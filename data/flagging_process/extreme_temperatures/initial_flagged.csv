@@ -1,4 +1,10 @@
 hash_id,code,kind,repeat,desc,narrative,extreme_temperatures_flag,classification_explanation,matched_positive_rules,matched_negative_rules
+91f57bc649a66fa6,2.31(c)(3),,False,Institutional Animal Care and Use Committee (IACUC).,"The August 2022 and February 2023 semi-annual reports to the Institutional Official (IO) were not signed by a majority of
+the IACUC members. Semiannual reports to the Institutional Official inform the IO of the current status of the animal
+program and facilities. The semiannual reports must be reviewed and signed by a majority of the IACUC members, and
+must include any minority views. This demonstrates consensus amongst the IACUC members, allows the opportunity for
+communication of any minority views, and helps to ensure animal health and well-being.
+Correct by August 31, 2023.",0,No positive rules matched,[],[]
 91f57bc649a66fa6,2.31(d)(2),,False,Institutional Animal Care and Use Committee (IACUC),"The amendment pertaining to the change of the principal investigator for protocol #99-01 was approved using email
 replies from the IACUC members. Appropriate IACUC review is necessary to safeguard the use of all animals in studies
 and ensures the protocols are in compliance with the Animal Welfare Act and Regulations. The IACUC shall review
